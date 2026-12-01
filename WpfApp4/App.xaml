@@ -5,8 +5,9 @@
              StartupUri="MainWindow.xaml">
     <Application.Resources>
         <Color x:Key="MainColor">#FFFFFF</Color>
-        <Color x:Key="AccentColor">#6A5ACD</Color>
+        <Color x:Key="AccentColor">#483D8B</Color>
         <Color x:Key="DiscountColor">#483D8B</Color>
+        <Color x:Key="AdditationColor">#483D8B</Color>
 
         <SolidColorBrush x:Key="MainBrush" Color="{StaticResource MainColor}"/>
         <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>

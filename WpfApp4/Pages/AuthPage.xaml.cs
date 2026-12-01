@@ -67,11 +67,6 @@ namespace WpfApp4.Pages
             }
         }
 
-        private void EnterReg_Click(object sender, RoutedEventArgs e)
-        {
-            NavigationService.Navigate(new RegistrPage());
-        }
-
         private void EnterGosti_Click(object sender, RoutedEventArgs e)
         {
             NavigationService.Navigate(new CatalogPage());
