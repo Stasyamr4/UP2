@@ -34,5 +34,6 @@ namespace WpfApp4.Pages
            
             ProductList.ItemsSource = products;
         }
+        
     }
 }
