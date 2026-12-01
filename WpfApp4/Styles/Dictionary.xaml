@@ -44,5 +44,13 @@
             <Setter Property="FontSize" Value="14"/>
             <Setter Property="FontWeight" Value="Bold"/>
         </Style>
-    
+
+    <Style TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource MainBrush }"/>
+    </Style>
+    <Style x:Key="DiscountBorder" TargetType="Border">
+        <Style.Triggers>
+      
+        </Style.Triggers>
+    </Style>
 </ResourceDictionary>

@@ -23,7 +23,7 @@
             <ListView x:Name="ProductList" Grid.Row="1"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
             <ListView.ItemTemplate>
                 <DataTemplate>
-                    <Border Margin="10"  Background="Transparent" BorderBrush="Black" BorderThickness="1">
+                    <Border Margin="10" BorderBrush="Black" BorderThickness="1">
                         <Grid>
                             <Grid.ColumnDefinitions >
                                 <ColumnDefinition Width="160"></ColumnDefinition>
