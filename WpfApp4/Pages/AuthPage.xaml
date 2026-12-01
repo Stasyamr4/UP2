@@ -17,10 +17,8 @@
             <TextBox x:Name="Login" ToolTip="Введите логин"></TextBox>
             <TextBlock Text="Введите пароль" Margin="0,0,0,10" HorizontalAlignment="Center"></TextBlock>
             <PasswordBox x:Name="Password" ToolTip="Введите пароль"></PasswordBox>
-
             <Button x:Name="Enter" Width="200" Height="30" Margin="0,20,0,0" Content="ВХОД" Click="Enter_Click"></Button>
-           
-           
+ 
         </StackPanel>
         <Button x:Name="EnterGosti" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="20" Content="Войти как гость" Click="EnterGosti_Click"></Button>
     </Grid>

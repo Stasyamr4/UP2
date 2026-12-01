@@ -27,11 +27,11 @@
                                 <ColumnDefinition Width="*"></ColumnDefinition>
                                 <ColumnDefinition Width="120"></ColumnDefinition>
                             </Grid.ColumnDefinitions>
-                            <Border Grid.Column="0" BorderBrush="Black" >
+                            <Border Grid.Column="0" >
                                 <Image Source="{Binding Image, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"></Image>
                             </Border>
                             
-                            <Border Grid.Column="1" BorderBrush="Black" Margin="20,0,0,0">
+                            <Border Grid.Column="1"  Margin="20,0,0,0">
                                 <StackPanel HorizontalAlignment="Left">
                                     <StackPanel HorizontalAlignment="Left" Orientation="Horizontal" Margin="0,0,0,5">
                                         <TextBlock Text="{Binding CategoryName}"></TextBlock>
@@ -47,7 +47,7 @@
                                     
                                 </StackPanel>
                             </Border>
-                            <Border Grid.Column="2" BorderBrush="Black" Margin="20,0,0,0">
+                            <Border Grid.Column="2"  Margin="20,0,0,0">
                                 <TextBlock Text="{Binding DiscountNum}"></TextBlock>
                             </Border>
                         </Grid>
