@@ -8,13 +8,8 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="RegistrPage">
 
-    <Grid>
-        <Grid.Background>
-            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
-                <GradientStop Color="#FF96B1DC"/>
-                <GradientStop Color="#FF9AE6A9" Offset="1"/>
-            </LinearGradientBrush>
-        </Grid.Background>
+    <Grid Background="White">
+       
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
             <TextBlock Text="МАГАЗИН ОДЕЖДЫ" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
             <TextBlock Text="Регистрация" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>

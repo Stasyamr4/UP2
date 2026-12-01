@@ -37,7 +37,12 @@ namespace WpfApp4.Pages
 
         private void ProfilButton_Click(object sender, RoutedEventArgs e)
         {
+            if (user.Role != null)
             NavigationService.Navigate(new ProfilePage(user));
+            else
+            {
+                NavigationService.Navigate(new AuthPage( ));
+            }
         }
     }
 }

@@ -12,7 +12,7 @@ namespace WpfApp4
         {
             get
             {
-                return Role.Name;
+                return Role?.Name;
             }
         }
     }

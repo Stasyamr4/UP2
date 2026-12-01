@@ -8,13 +8,8 @@
       d:DesignHeight="450" d:DesignWidth="800"
       Title="ProfilePage">
 
-    <Grid>
-        <Grid.Background>
-            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
-                <GradientStop Color="#FFF9F585"/>
-                <GradientStop Color="#FFDFB6EF" Offset="1"/>
-            </LinearGradientBrush>
-        </Grid.Background>
+    <Grid Background="White">
+       
         <Border HorizontalAlignment="Center" VerticalAlignment="Center">
             <StackPanel>
                 <TextBlock Text="{Binding Name}"></TextBlock>
