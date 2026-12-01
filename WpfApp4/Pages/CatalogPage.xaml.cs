@@ -34,15 +34,5 @@ namespace WpfApp4.Pages
            
             ProductList.ItemsSource = products;
         }
-
-        private void ProfilButton_Click(object sender, RoutedEventArgs e)
-        {
-            if (user.Role != null)
-            NavigationService.Navigate(new ProfilePage(user));
-            else
-            {
-                NavigationService.Navigate(new AuthPage( ));
-            }
-        }
     }
 }

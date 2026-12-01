@@ -15,9 +15,12 @@
             <RowDefinition Height="*"></RowDefinition>
         </Grid.RowDefinitions>
         <Border Grid.Row="0">
-            <Button x:Name="ProfilButton" Content="Профиль" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,20,20,0" Click="ProfilButton_Click"></Button>
+            <StackPanel Orientation="Horizontal">
+             <TextBlock Text="ВелосипедДрайв" VerticalAlignment="Center" FontSize="24" Margin="10"></TextBlock>
+            <Image Source="/Images/icon.png" Margin="10" HorizontalAlignment="Left"></Image>
+            </StackPanel>
         </Border>
-        <ListView x:Name="ProductList" Grid.Row="1"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
+            <ListView x:Name="ProductList" Grid.Row="1"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <Border Margin="10"  Background="Transparent" BorderBrush="Black" BorderThickness="1">
