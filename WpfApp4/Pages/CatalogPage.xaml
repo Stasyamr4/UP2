@@ -23,7 +23,7 @@
             <ListView x:Name="ProductList" Grid.Row="1"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
             <ListView.ItemTemplate>
                 <DataTemplate>
-                    <Border Margin="10" BorderBrush="Black" BorderThickness="1">
+                    <Border Margin="10" BorderBrush="Black" BorderThickness="1" Style="{StaticResource DiscountBorder}">
                         <Grid>
                             <Grid.ColumnDefinitions >
                                 <ColumnDefinition Width="160"></ColumnDefinition>
@@ -41,10 +41,10 @@
                                         <TextBlock Text="|" Margin="5,0,0,0"></TextBlock>
                                         <TextBlock Text="{Binding Name}" Margin="5,0,0,0"></TextBlock>
                                     </StackPanel>
-                                    <StackPanel Orientation="Horizontal">
-                                        <TextBlock Text="Описание: "></TextBlock>
-                                        <TextBlock Margin="3,0,0,0" Text="{Binding Description}"></TextBlock>
-                                    </StackPanel>
+                                    <TextBlock TextWrapping="Wrap" >
+                                        <Run Text="Описание: "></Run>
+                                        <Run Text="{Binding Description}"></Run>
+                                    </TextBlock>
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="Производитель: "></TextBlock>
                                         <TextBlock Margin="3,0,0,0" Text="{Binding ProducerName}"></TextBlock>

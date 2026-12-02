@@ -50,7 +50,9 @@
     </Style>
     <Style x:Key="DiscountBorder" TargetType="Border">
         <Style.Triggers>
-      
+            <DataTrigger Binding="{Binding Discount15}" Value="True">
+                <Setter Property="Background" Value="{StaticResource AccentBrush}"></Setter>
+            </DataTrigger>
         </Style.Triggers>
     </Style>
 </ResourceDictionary>
