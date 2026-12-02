@@ -26,14 +26,56 @@ namespace WpfApp4.Pages
         {
             InitializeComponent();
             user = us;
+            this.DataContext = user;
             ProductList.ItemsSource = products;
+            LoadData();
         }
         public CatalogPage()
         {
             InitializeComponent();
-           
+
             ProductList.ItemsSource = products;
+            LoadData();
         }
-        
+
+        private void OrdersShowButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void LogoutButton_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+
+        private void SearchTextBox_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
+        }
+
+        private void DiscountComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
+        }
+
+        private void SortComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
+        }
+        public void LoadData()
+        {
+            ProductList.ItemsSource = products;
+            if (user != null && user.Role != null)
+            {
+                LogoutButton.Visibility = Visibility.Visible;
+                UserNameTextBlock.Visibility = Visibility.Visible;
+                if (user.RoleID == 1 || user.RoleID == 2)
+                {
+                    OrdersShowButton.Visibility = Visibility.Visible;
+                    ToolsBorder.Visibility = Visibility.Visible;
+                }
+            }
+        }
     }
 }

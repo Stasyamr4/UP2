@@ -12,15 +12,46 @@
         
         <Grid.RowDefinitions>
             <RowDefinition Height="60"></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
             <RowDefinition Height="*"></RowDefinition>
         </Grid.RowDefinitions>
         <Border Grid.Row="0">
+            <Grid>
             <StackPanel Orientation="Horizontal">
              <TextBlock Text="ВелосипедДрайв" VerticalAlignment="Center" FontSize="24" Margin="10"></TextBlock>
             <Image Source="/Images/icon.png" Margin="10" HorizontalAlignment="Left"></Image>
             </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock x:Name="UserNameTextBlock" Style="{StaticResource BasicTextStyle}" VerticalAlignment="Center"  Text="{Binding Name}" Margin="0,0,20,0" Visibility="Collapsed"/>
+                    <Button x:Name="OrdersShowButton" Content="Заказы" VerticalAlignment="Center" Margin="0,0,10,0" Visibility="Collapsed" Click="OrdersShowButton_Click"/>
+                    <Button x:Name="LogoutButton" Content="Выйти" VerticalAlignment="Center" Margin="0,0,10,0" Visibility="Collapsed" Click="LogoutButton_Click"/>
+            </StackPanel>
+            </Grid>
         </Border>
-            <ListView x:Name="ProductList" Grid.Row="1"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
+        <Border x:Name="ToolsBorder" Grid.Row="1" Padding="10,5" Visibility="Collapsed">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Поиск: " Style="{StaticResource BasicTextStyle}" VerticalAlignment="Center"/>
+                <TextBox x:Name="SearchTextBox" TextChanged="SearchTextBox_TextChanged" Margin="10,0,10,0" MinWidth="170" VerticalAlignment="Center"></TextBox>
+                <TextBlock Text="Скидка: " Style="{StaticResource BasicTextStyle}" VerticalAlignment="Center"/>
+                <ComboBox x:Name="DiscountComboBox" VerticalAlignment="Center" Margin="10,0,0,0" SelectionChanged="DiscountComboBox_SelectionChanged" SelectedIndex="0">
+                    <ComboBoxItem Content="Все диапазоны"></ComboBoxItem>
+                    <ComboBoxItem Content="0-11,99%"></ComboBoxItem>
+                    <ComboBoxItem Content="12-18,99%"></ComboBoxItem>
+                    <ComboBoxItem Content="19% и более"></ComboBoxItem>
+                </ComboBox>
+                <TextBlock Text="Сортировка: " Margin="20,0,0,0" Style="{StaticResource BasicTextStyle}" VerticalAlignment="Center"/>
+                <ComboBox x:Name="SortComboBox" VerticalAlignment="Center" Margin="10,0,0,0" SelectionChanged="SortComboBox_SelectionChanged" SelectedIndex="0">
+                    <ComboBoxItem Content="Без сортировки"></ComboBoxItem>
+                    <ComboBoxItem Content="Количество (по возрастанию)"></ComboBoxItem>
+                    <ComboBoxItem Content="Количество (по убыванию)"></ComboBoxItem>
+                    <ComboBoxItem Content="Цена (по возрастанию)"></ComboBoxItem>
+                    <ComboBoxItem Content="Цена (по убыванию)"></ComboBoxItem>
+                    <ComboBoxItem Content="Скидка (по возрастанию)"></ComboBoxItem>
+                    <ComboBoxItem Content="Скидка (по убыванию)"></ComboBoxItem>
+                </ComboBox>
+            </StackPanel>
+        </Border>
+        <ListView x:Name="ProductList" Grid.Row="2"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <Border Margin="10" BorderBrush="Black" BorderThickness="1" Style="{StaticResource DiscountBorder}">
