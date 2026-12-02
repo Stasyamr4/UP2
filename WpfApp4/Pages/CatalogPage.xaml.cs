@@ -40,12 +40,12 @@ namespace WpfApp4.Pages
 
         private void OrdersShowButton_Click(object sender, RoutedEventArgs e)
         {
-
+            NavigationService.Navigate(new OrdersPage(user));
         }
 
         private void LogoutButton_Click(object sender, RoutedEventArgs e)
         {
-
+            NavigationService.Navigate(new AuthPage());
         }
 
 
