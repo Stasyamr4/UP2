@@ -51,7 +51,7 @@
                 </ComboBox>
             </StackPanel>
         </Border>
-        <ListView x:Name="ProductList" Grid.Row="2"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" >
+        <ListView x:Name="ProductList" Grid.Row="2"  ScrollViewer.HorizontalScrollBarVisibility="Disabled"  HorizontalContentAlignment="Stretch" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="ProductList_SelectionChanged" >
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <Border Margin="10" BorderBrush="Black" BorderThickness="1" Style="{StaticResource DiscountBorder}">

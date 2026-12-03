@@ -17,7 +17,7 @@
                     <RowDefinition Height="200"></RowDefinition>
                     <RowDefinition Height="50"></RowDefinition>
                 </Grid.RowDefinitions>
-                <Image Grid.Row="0" Source="{Binding Photo, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"/>
+                <Image Grid.Row="0" Source="{Binding Image, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"/>
                 <Button x:Name="SelectProductImageButton" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Выбрать изображение" Click="SelectProductImageButton_Click"/>
             </Grid>
         </Border>
