@@ -23,6 +23,10 @@ namespace WpfApp4.Windows
         public ProductEditWindow(Product prod)
         {
             InitializeComponent();
+            product = prod;
+            this.DataContext = product;
+            LoadData();
+            
         }
         public ProductEditWindow()
         {
