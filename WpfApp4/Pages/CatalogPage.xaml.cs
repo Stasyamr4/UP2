@@ -67,7 +67,7 @@ namespace WpfApp4.Pages
         }
         private void ProductsList_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
-            if (user == null || user.Role == null || user.RoleID != 4)
+            if (user == null || user.Role == null || user.RoleID != 1)
             {
                 ProductList.SelectedItem = null;
                 return;
