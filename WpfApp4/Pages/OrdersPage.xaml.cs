@@ -21,6 +21,7 @@ namespace WpfApp4.Pages
     public partial class OrdersPage : Page
     {
         User user = new User();
+        List<Order> orders = Core.Context.Order.ToList();
         public OrdersPage(User us)
         {
             InitializeComponent();
