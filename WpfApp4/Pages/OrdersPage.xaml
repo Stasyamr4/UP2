@@ -26,7 +26,7 @@
                 </StackPanel>
             </Grid>
         </Border>
-        <ListView x:Name="OrderList" Grid.Row="1" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}">
+        <ListView x:Name="OrderList" Grid.Row="1" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="OrderList_SelectionChanged">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <Border BorderBrush="Black" BorderThickness="1" Margin="0,7,0,0">
@@ -51,7 +51,7 @@
                                     </TextBlock>
                                     <TextBlock Style="{StaticResource BasicTextStyle}">
                                     <Run Text="Дата заказа: "></Run>
-                                    <Run Text="{Binding OrderDate, Mode=OneWay}" ></Run>
+                                    <Run Text="{Binding DateOrder, Mode=OneWay}" ></Run>
                                     </TextBlock>
                                 </StackPanel>
                             </Border>

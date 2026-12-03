@@ -26,6 +26,18 @@ namespace WpfApp4.Pages
         {
             InitializeComponent();
             user = us;
+            OrderList.ItemsSource  = orders;
+            LogoutButton.Visibility = Visibility.Visible;
+        }
+
+        private void LogoutButton_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new AuthPage());
+        }
+
+        private void OrderList_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+
         }
     }
 }
