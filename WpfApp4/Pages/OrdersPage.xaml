@@ -9,6 +9,63 @@
       Title="OrdersPage">
 
     <Grid>
-        
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Border Grid.Row="0" Background="{StaticResource Additationbrush}">
+            <Grid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <TextBlock Margin="10,0,0,0" Text="ВелосипедДрайв" Foreground="{StaticResource MainBrush}" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
+                    <Image Source="/Images/icon.png"  HorizontalAlignment="Left" Margin="10"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBlock x:Name="UserNameTextBlock" Style="{StaticResource BasicTextStyle}" VerticalAlignment="Center" Foreground="White" Text="{Binding Name}" Margin="0,0,20,0" Visibility="Collapsed"/>
+                    <Button x:Name="LogoutButton" Content="Выйти" VerticalAlignment="Center" Margin="0,0,10,0" Visibility="Collapsed" Click="LogoutButton_Click"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+        <ListView x:Name="OrderList" Grid.Row="1" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}">
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <Border BorderBrush="Black" BorderThickness="1" Margin="0,7,0,0">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition></ColumnDefinition>
+                                <ColumnDefinition Width="160"></ColumnDefinition>
+                            </Grid.ColumnDefinitions>
+                            <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Margin="10,5,5,5">
+                                <StackPanel Margin="10,5">
+                                    <TextBlock Style="{StaticResource BasicTextStyle}">
+                                    <Run Text="Артикул заказа: "></Run>
+                                    <Run Text="{Binding OrderArticle, Mode=OneWay}"></Run>
+                                    </TextBlock>
+                                    <TextBlock Style="{StaticResource BasicTextStyle}">
+                                    <Run Text="Статус заказа: "></Run>
+                                    <Run Text="{Binding OrderStatusName, Mode=OneWay}"></Run>
+                                    </TextBlock>
+                                    <TextBlock Style="{StaticResource BasicTextStyle}">
+                                    <Run Text="Адрес ПВЗ: "></Run>
+                                    <Run Text="{Binding OrderPickUpPointAddress, Mode=OneWay}"></Run>
+                                    </TextBlock>
+                                    <TextBlock Style="{StaticResource BasicTextStyle}">
+                                    <Run Text="Дата заказа: "></Run>
+                                    <Run Text="{Binding OrderDate, Mode=OneWay}" ></Run>
+                                    </TextBlock>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Margin="10,5,5,5">
+                                <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="5">
+                                    <TextBlock Text="Дата доставки:" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
+                                    <TextBlock Text="{Binding DateDelivery}" TextWrapping="Wrap" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
     </Grid>
 </Page>

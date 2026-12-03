@@ -84,6 +84,7 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Model1.edmx</DependentUpon>
     </Compile>
+    <Compile Include="Models\Order.cs" />
     <Compile Include="Models\ProductPartial.cs" />
     <Compile Include="Models\UserPartial.cs" />
     <Compile Include="Order.cs">
