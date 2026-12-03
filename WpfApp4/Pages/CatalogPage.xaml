@@ -86,7 +86,8 @@
                                     </StackPanel>
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="Цена: "></TextBlock>
-                                        <TextBlock Margin="3,0,0,0" Text="{Binding Price}"></TextBlock>
+                                        <TextBlock Margin="3,0,0,0" Text="{Binding Price}" Style="{StaticResource OldPrice}"></TextBlock>
+                                        <TextBlock Margin="3,0,0,0" Text="{Binding FinalPrice}" Style="{StaticResource  NewPrice}"></TextBlock>
                                     </StackPanel>
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="Единица измерения: "></TextBlock>

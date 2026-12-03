@@ -44,5 +44,31 @@ namespace WpfApp4
                 return Discount > 15;
             }
         }
+        public bool HasDiscount
+        {
+            get
+            {
+                return Discount > 0;
+            }
+        }
+        public string FinalPrice
+        {
+            get
+            {
+                if (Discount > 0)
+                {
+                    decimal result = Price - ((Price / 100) * Discount);
+                    return $"{result:0.##}";
+                }
+                return string.Empty;
+            }
+        }
+        public bool IsOutOfStock
+        {
+            get
+            {
+                return Count == 0;
+            }
+        }
     }
 }

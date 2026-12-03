@@ -36,7 +36,9 @@ namespace WpfApp4.Pages
 
             ProductList.ItemsSource = products;
             LoadData();
+
         }
+        
 
         private void OrdersShowButton_Click(object sender, RoutedEventArgs e)
         {
@@ -51,18 +53,19 @@ namespace WpfApp4.Pages
 
         private void SearchTextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-
+            UpdateProducts();
         }
 
         private void DiscountComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
-
+            UpdateProducts();
         }
 
         private void SortComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
-
+            UpdateProducts();
         }
+       
         public void LoadData()
         {
             ProductList.ItemsSource = products;
@@ -77,5 +80,60 @@ namespace WpfApp4.Pages
                 }
             }
         }
+        private void UpdateProducts()
+        {
+            if (ProductList == null || DiscountComboBox == null || SortComboBox == null)
+            {
+                return;
+            }
+            var result = products.AsEnumerable();
+
+            string search = SearchTextBox.Text.Trim().ToLower();
+            if (!String.IsNullOrWhiteSpace(search))
+            {
+                result = result.Where(r => (r.Name ?? "").ToLower().Contains(search) ||
+                (r.ProducerName ?? "").ToLower().Contains(search) ||
+                (r.SupplierName ?? "").ToLower().Contains(search) ||
+                (r.CategoryName ?? "").ToLower().Contains(search) ||
+                (r.Description ?? "").ToLower().Contains(search) ||
+                (r.ProducerName ?? "").ToLower().Contains(search)
+                );
+            }
+            switch (DiscountComboBox.SelectedIndex)
+            {
+                case 1:
+                    result = result.Where(r => r.Discount >= 0 && r.Discount < 12);
+                    break;
+                case 2:
+                    result = result.Where(r => r.Discount >= 12 && r.Discount < 19);
+                    break;
+                case 3:
+                    result = result.Where(r => r.Discount >= 19);
+                    break;
+            }
+            switch (SortComboBox.SelectedIndex)
+            {
+                case 1:
+                    result = result.OrderBy(r => r.Count);
+                    break;
+                case 2:
+                    result = result.OrderByDescending(r => r.Count);
+                    break;
+                case 3:
+                    result = result.OrderBy(r => r.Price);
+                    break;
+                case 4:
+                    result = result.OrderByDescending(r => r.Price);
+                    break;
+                case 5:
+                    result = result.OrderBy(r => r.Discount);
+                    break;
+                case 6:
+                    result = result.OrderByDescending(r => r.Discount);
+                    break;
+            }
+            ProductList.ItemsSource = result.ToList();
+        }
     }
+
 }
