@@ -65,7 +65,31 @@ namespace WpfApp4.Pages
         {
             UpdateProducts();
         }
-       
+        private void ProductsList_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (user == null || user.Role == null || user.RoleID != 4)
+            {
+                ProductList.SelectedItem = null;
+                return;
+            }
+            if (!(ProductList.SelectedItem is Product prod))
+            {
+                return;
+            }
+            ProductList.SelectedItem = null;
+
+            var editWindow = new Windows.ProductEditWindow(prod);
+            if (editWindow.ShowDialog() == true)
+            {
+                RefreshProducts();
+            }
+        }
+        private void RefreshProducts()
+        {
+            products = Core.Context.Product.ToList();
+            UpdateProducts();
+        }
+
         public void LoadData()
         {
             ProductList.ItemsSource = products;
