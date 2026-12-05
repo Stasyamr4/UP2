@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp4.Windows"
         mc:Ignorable="d"
-        Title="ProductEditWindow" Height="450" Width="800">
+        Title="ВелосипедДрайв" Height="450" Width="800" Icon="/Images/icon.png" WindowStartupLocation="CenterOwner">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="250"></ColumnDefinition>
@@ -27,7 +27,7 @@
                 <TextBlock Text="Введите артикул товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
                 <TextBox x:Name="ProductArticleBox" Margin="5"></TextBox>
                 <TextBlock Text="Введите название товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
-                <TextBox x:Name="ProductNameBox" Margin="5"></TextBox>
+                <TextBox x:Name="ProductNameBox" Margin="5" TextWrapping="Wrap"></TextBox>
                 <TextBlock Text="Введите единицу измерения товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
                 <TextBox x:Name="ProductUnitBox" Margin="5"></TextBox>
                 <TextBlock Text="Введите цену товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
@@ -43,7 +43,7 @@
                 <TextBlock Text="Введите количество товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
                 <TextBox x:Name="ProductQuantityBox" Margin="5"></TextBox>
                 <TextBlock Text="Введите описание товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
-                <TextBox x:Name="ProductDescriptionBox" Margin="5"></TextBox>
+                <TextBox x:Name="ProductDescriptionBox" Margin="5"  TextWrapping="Wrap"></TextBox>
             </StackPanel>
             </ScrollViewer>
         </Border>

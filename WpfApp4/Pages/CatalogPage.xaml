@@ -67,14 +67,14 @@
 
                             <Border Grid.Column="1"  BorderBrush="Black" Margin="10" BorderThickness="1" >
                                 <StackPanel HorizontalAlignment="Left" Margin="5,5,0,0">
-                                    <StackPanel  Orientation="Horizontal" Margin="0,0,0,5">
-                                        <TextBlock Text="{Binding CategoryName}"></TextBlock>
-                                        <TextBlock Text="|" Margin="5,0,0,0"></TextBlock>
-                                        <TextBlock Text="{Binding Name}" Margin="5,0,0,0"></TextBlock>
-                                    </StackPanel>
+                                    <TextBlock TextWrapping="Wrap">
+                                        <Run Text="{Binding CategoryName, Mode=OneWay}"></Run>
+                                        <Run Text=" | "></Run>
+                                        <Run Text="{Binding Name, Mode=OneWay}"></Run>
+                                    </TextBlock>
                                     <TextBlock TextWrapping="Wrap" >
                                         <Run Text="Описание: "></Run>
-                                        <Run Text="{Binding Description}"></Run>
+                                        <Run Text="{Binding Description, Mode=OneWay}"></Run>
                                     </TextBlock>
                                     <StackPanel Orientation="Horizontal">
                                         <TextBlock Text="Производитель: "></TextBlock>
