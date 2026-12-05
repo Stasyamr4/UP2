@@ -83,6 +83,11 @@ namespace WpfApp4.Pages
                 {
                     OrdersShowButton.Visibility = Visibility.Visible;
                     ToolsBorder.Visibility = Visibility.Visible;
+                    
+                    if (user.RoleID == 1)
+                    {
+                        AddProduct.Visibility = Visibility.Visible;
+                    }
                 }
             }
         }
@@ -155,6 +160,19 @@ namespace WpfApp4.Pages
             ProductList.SelectedItem = null;
 
             var editWindow = new Windows.ProductEditWindow(prod);
+            if (editWindow.ShowDialog() == true)
+            {
+                RefreshProducts();
+            }
+        }
+
+        private void AddProduct_Click(object sender, RoutedEventArgs e)
+        {
+            if (user == null || user.Role == null || user.RoleID != 1)
+            {
+                return;
+            }
+            var editWindow = new Windows.ProductEditWindow();
             if (editWindow.ShowDialog() == true)
             {
                 RefreshProducts();

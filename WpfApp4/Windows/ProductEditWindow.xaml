@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp4.Windows"
         mc:Ignorable="d"
-        Title="ВелосипедДрайв" Height="450" Width="800" Icon="/Images/icon.png" WindowStartupLocation="CenterOwner">
+        Title="ВелосипедДрайв" Height="450" Width="800" MinHeight="400" MinWidth="600" Icon="/Images/icon.png" WindowStartupLocation="CenterOwner">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="250"></ColumnDefinition>
