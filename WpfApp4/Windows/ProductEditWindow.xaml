@@ -11,14 +11,21 @@
             <ColumnDefinition Width="250"></ColumnDefinition>
             <ColumnDefinition></ColumnDefinition>
         </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="auto"></RowDefinition>
+        </Grid.RowDefinitions>
         <Border Grid.Column="0">
             <Grid>
                 <Grid.RowDefinitions>
                     <RowDefinition Height="200"></RowDefinition>
-                    <RowDefinition Height="50"></RowDefinition>
+                    <RowDefinition Height="auto"></RowDefinition>
                 </Grid.RowDefinitions>
                 <Image Grid.Row="0" Source="{Binding Image, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"/>
-                <Button x:Name="SelectProductImageButton" Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center" Content="Выбрать изображение" Click="SelectProductImageButton_Click"/>
+                <StackPanel Grid.Row="1">
+                    <Button x:Name="SelectProductImageButton" Margin="5,10,5,10"  HorizontalAlignment="Center" VerticalAlignment="Center" Content="Выбрать изображение" Click="SelectProductImageButton_Click"/>
+                    <Button x:Name="ResetButton" HorizontalAlignment="Center" Margin="5,10,5,10" VerticalAlignment="Center" Content="Сбросить изображение" Click="ResetButton_Click"></Button>
+                </StackPanel>
             </Grid>
         </Border>
         <Border Grid.Column="1">
@@ -35,7 +42,7 @@
                 <TextBlock Text="Выберите поставщика товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
                 <ComboBox x:Name="SupplierComboBox" Margin="10" DisplayMemberPath="Name" SelectedValuePath="ID"></ComboBox>
                 <TextBlock Text="Выберите производителя товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
-                <ComboBox x:Name="ManufacturerComboBox" Margin="10" DisplayMemberPath="Name" SelectedValuePath="ID"></ComboBox>
+                <ComboBox x:Name="ProducerComboBox" Margin="10" DisplayMemberPath="Name" SelectedValuePath="ID"></ComboBox>
                 <TextBlock Text="Выберите категорию товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
                 <ComboBox x:Name="CategoryComboBox" Margin="10" DisplayMemberPath="Name" SelectedValuePath="ID"></ComboBox>
                 <TextBlock Text="Введите скидку товара" Style="{StaticResource BasicTextStyle}" HorizontalAlignment="Center"/>
@@ -47,5 +54,6 @@
             </StackPanel>
             </ScrollViewer>
         </Border>
+        <Button x:Name="SaveButton" Grid.Row="1" Grid.Column="1" Margin="0,0,10,10" HorizontalAlignment="Right" VerticalAlignment="Center"  Content="Сохранить" Click="SaveButton_Click"></Button>
     </Grid>
 </Window>
