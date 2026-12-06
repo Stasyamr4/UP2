@@ -24,5 +24,15 @@ namespace WpfApp4.Pages
         {
             InitializeComponent();
         }
+
+        private void Enter_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
+
+        private void Gosti_Click(object sender, RoutedEventArgs e)
+        {
+
+        }
     }
 }

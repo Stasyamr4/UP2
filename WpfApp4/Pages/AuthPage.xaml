@@ -9,6 +9,15 @@
       Title="AuthPage">
 
     <Grid>
-        
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Магазин игрушек" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
+            <TextBlock Text="АВТОРИЗАЦИЯ" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
+            <TextBlock Text="Введите логин" Margin="0,0,0,10" HorizontalAlignment="Center"></TextBlock>
+            <TextBox x:Name="Login" ToolTip="Введите логин"></TextBox>
+            <TextBlock Text="Введите пароль" Margin="0,0,0,10" HorizontalAlignment="Center"></TextBlock>
+            <PasswordBox x:Name="Password" ToolTip="Введите пароль"></PasswordBox>
+            <Button x:Name="Enter" Width="200" Height="30" Margin="0,20,0,0" Content="ВХОД" Click="Enter_Click"></Button>
+        </StackPanel>
+        <Button x:Name="Gosti" Content="Войти как гость" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="20" Padding="7" Click="Gosti_Click"></Button>
     </Grid>
 </Page>
