@@ -159,6 +159,20 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="Images\1.JPG" />
+    <Resource Include="Images\10.JPG" />
+    <Resource Include="Images\2.JPG" />
+    <Resource Include="Images\3.JPG" />
+    <Resource Include="Images\4.JPG" />
+    <Resource Include="Images\5.JPG" />
+    <Resource Include="Images\6.JPG" />
+    <Resource Include="Images\7.JPG" />
+    <Resource Include="Images\8.JPG" />
+    <Resource Include="Images\9.JPG" />
+    <Resource Include="Images\icon.ico" />
+    <Resource Include="Images\icon.jpg" />
+    <Resource Include="Images\icon.png" />
+    <Resource Include="Images\picture.png" />
     <Content Include="Model1.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>Model1.Context.cs</LastGenOutput>
@@ -172,6 +186,11 @@
   </ItemGroup>
   <ItemGroup>
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\" />
+    <Folder Include="Pages\" />
+    <Folder Include="Windows\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
