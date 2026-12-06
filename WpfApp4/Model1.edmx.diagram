@@ -4,27 +4,27 @@
   <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
     <!-- Diagram content (shape and connector positions) -->
     <edmx:Diagrams>
-      <Diagram DiagramId="9dcc1b918f4543a9af95b866e49ec0a1" Name="Diagram1">
-        <EntityTypeShape EntityType="BicycleModel.Address" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Order" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Producer" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Product_Order" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Role" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Status" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.Supplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
-        <EntityTypeShape EntityType="BicycleModel.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
-        <AssociationConnector Association="BicycleModel.FK_Order_Address" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Product_Category" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Order_Status" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Order_User" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Product_Order_Order1" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Product_Producer" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Product_Order_Product1" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_Product_Supplier" ManuallyRouted="false" />
-        <AssociationConnector Association="BicycleModel.FK_User_Role" ManuallyRouted="false" />
+      <Diagram DiagramId="615683338e734d6d84573a9595a7085d" Name="Diagram1">
+        <EntityTypeShape EntityType="Mura_BicycleModel.Address" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Order" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Producer" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Product_Order" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Role" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Status" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.Supplier" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="Mura_BicycleModel.User" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Order_Address" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Product_Order_Order1" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Product_Producer" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Product_Order_Product1" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="Mura_BicycleModel.FK_User_Role" ManuallyRouted="false" />
       </Diagram>
     </edmx:Diagrams>
   </edmx:Designer>
