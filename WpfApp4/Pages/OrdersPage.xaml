@@ -6,18 +6,19 @@
       xmlns:local="clr-namespace:WpfApp4.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="OrdersPage">
+      Title="Заказы">
 
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition Height="50"></RowDefinition>
+            <RowDefinition Height="Auto"></RowDefinition>
             <RowDefinition></RowDefinition>
         </Grid.RowDefinitions>
         <Border Grid.Row="0" Background="{StaticResource Additationbrush}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
                     <TextBlock Margin="10,0,0,0" Text="ВелосипедДрайв" Foreground="{StaticResource MainBrush}" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
-                    <Image Source="/Images/icon.png"  HorizontalAlignment="Left" Margin="10"/>
+                    <Image Source="/Images/icon.png" HorizontalAlignment="Left" Margin="10"/>
                 </StackPanel>
 
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
@@ -26,7 +27,8 @@
                 </StackPanel>
             </Grid>
         </Border>
-        <ListView x:Name="OrderList" Grid.Row="1" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="OrderList_SelectionChanged">
+        <Button x:Name="CreateNewOrderButton" Grid.Row="1" Visibility="Collapsed" HorizontalAlignment="Left" Content="Добавить заказ" Margin="5,5" Click="CreateNewOrderButton_Click"/>
+        <ListView x:Name="OrderList" Grid.Row="2" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" d:ItemsSource="{d:SampleData ItemCount=5}" SelectionChanged="OrderList_SelectionChanged">
             <ListView.ItemTemplate>
                 <DataTemplate>
                     <Border BorderBrush="Black" BorderThickness="1" Margin="0,7,0,0">
@@ -37,21 +39,21 @@
                             </Grid.ColumnDefinitions>
                             <Border Grid.Column="0" BorderBrush="Gray" BorderThickness="1" Margin="10,5,5,5">
                                 <StackPanel Margin="10,5">
-                                    <TextBlock Style="{StaticResource BasicTextStyle}">
-                                    <Run Text="Артикул заказа: "></Run>
-                                    <Run Text="{Binding OrderArticle, Mode=OneWay}"></Run>
+                                    <TextBlock Style="{StaticResource BasicTextStyle}" TextWrapping="Wrap">
+                                        <Run Text="Артикул заказа: "></Run>
+                                        <Run Text="{Binding OrderArticle, Mode=OneWay}"></Run>
                                     </TextBlock>
                                     <TextBlock Style="{StaticResource BasicTextStyle}">
-                                    <Run Text="Статус заказа: "></Run>
-                                    <Run Text="{Binding OrderStatusName, Mode=OneWay}"></Run>
+                                        <Run Text="Статус заказа: "></Run>
+                                        <Run Text="{Binding OrderStatusName, Mode=OneWay}"></Run>
+                                    </TextBlock>
+                                    <TextBlock Style="{StaticResource BasicTextStyle}" TextWrapping="Wrap">
+                                        <Run Text="Адрес ПВЗ: "></Run>
+                                        <Run Text="{Binding OrderPickUpPointAddress, Mode=OneWay}"></Run>
                                     </TextBlock>
                                     <TextBlock Style="{StaticResource BasicTextStyle}">
-                                    <Run Text="Адрес ПВЗ: "></Run>
-                                    <Run Text="{Binding OrderPickUpPointAddress, Mode=OneWay}"></Run>
-                                    </TextBlock>
-                                    <TextBlock Style="{StaticResource BasicTextStyle}">
-                                    <Run Text="Дата заказа: "></Run>
-                                    <Run Text="{Binding DateOrder, Mode=OneWay}" ></Run>
+                                        <Run Text="Дата заказа: "></Run>
+                                        <Run Text="{Binding DateOrder, Mode=OneWay, StringFormat='dd.MM.yyyy'}"></Run>
                                     </TextBlock>
                                 </StackPanel>
                             </Border>
@@ -59,7 +61,7 @@
                             <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Margin="10,5,5,5">
                                 <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="5">
                                     <TextBlock Text="Дата доставки:" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
-                                    <TextBlock Text="{Binding DateDelivery}" TextWrapping="Wrap" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
+                                    <TextBlock Text="{Binding DateDelivery, Mode=OneWay, StringFormat='dd.MM.yyyy'}" TextWrapping="Wrap" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
                                 </StackPanel>
                             </Border>
                         </Grid>
