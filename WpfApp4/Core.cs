@@ -8,6 +8,6 @@ namespace WpfApp4
 {
     internal class Core
     {
-        public static Mura_ToysEntities Content = new Mura_ToysEntities();
+        public static Mura_ToysEntities Context = new Mura_ToysEntities();
     }
 }
