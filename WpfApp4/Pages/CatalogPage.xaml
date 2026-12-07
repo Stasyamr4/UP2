@@ -67,8 +67,8 @@
 
                             <Border Grid.Column="1"  BorderBrush="Black" Margin="10" BorderThickness="1" >
                                 <StackPanel HorizontalAlignment="Left" Margin="5,5,0,0">
-                                    <TextBlock TextWrapping="Wrap">
-                                        <Run Text="{Binding CategoryName, Mode=OneWay}"></Run>
+                                    <TextBlock TextWrapping="Wrap" FontWeight="Bold">
+                                        <Run Text="{Binding CategoryName, Mode=OneWay}" ></Run>
                                         <Run Text=" | "></Run>
                                         <Run Text="{Binding Name, Mode=OneWay}"></Run>
                                     </TextBlock>
