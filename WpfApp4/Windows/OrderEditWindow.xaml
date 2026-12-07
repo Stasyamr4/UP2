@@ -5,7 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp4.Windows"
         mc:Ignorable="d"
-        Title="OrderEditWindow" Height="450" Width="800">
+        Title="Игрушки" Height="450" Width="800"
+        Icon="/Images/icon.png">
+    
     <Grid>
         <Grid.RowDefinitions>
             <RowDefinition></RowDefinition>
