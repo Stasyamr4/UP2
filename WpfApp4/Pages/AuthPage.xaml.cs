@@ -37,7 +37,7 @@ namespace WpfApp4.Pages
             try
             {
                 var busy = Core.Content.User.FirstOrDefault(u => u.Login == login);
-                if ((busy == null) ||(busy != busy.Login != login))
+                if (busy == null ||  busy.Login != login)
                 {
                     MessageBox.Show("Такого пользователя нет в системе", "Проверьте правильность логина", MessageBoxButton.OK, MessageBoxImage.Error);
                     return false;
