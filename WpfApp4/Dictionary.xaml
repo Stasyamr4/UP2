@@ -57,7 +57,7 @@
     <Style x:Key="DiscountBorder" TargetType="Border">
         <Setter Property="Background" Value="{StaticResource MainBrush}"/>
         <Style.Triggers>
-            <DataTrigger Binding="{Binding Discount15}" Value="True">
+            <DataTrigger Binding="{Binding Discount17}" Value="True">
                 <Setter Property="Background" Value="{StaticResource DiscountBrush}"></Setter>
             </DataTrigger>
             <DataTrigger Binding="{Binding IsOutOfStock}" Value="True">
