@@ -17,7 +17,7 @@
         <Border Grid.Row="0" Background="{StaticResource Additationbrush}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
-                    <TextBlock Margin="10,0,0,0" Text="Игрушки" Foreground="{StaticResource MainBrush}" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
+                    <TextBlock Margin="10,0,0,0" Text="Игрушки" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
                     <Image Source="/Images/icon.png" HorizontalAlignment="Left" Margin="10"/>
                 </StackPanel>
 
