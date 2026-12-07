@@ -62,7 +62,7 @@
                                 <ColumnDefinition Width="120"></ColumnDefinition>
                             </Grid.ColumnDefinitions>
                             <Border Grid.Column="0" Margin="10" BorderThickness="1" BorderBrush="Black">
-                                <Image Source="{Binding Image, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"></Image>
+                                <Image Source="{Binding Iamge, TargetNullValue='pack://application:,,,/Images/picture.png', FallbackValue='pack://application:,,,/Images/picture.png'}"></Image>
                             </Border>
 
                             <Border Grid.Column="1"  BorderBrush="Black" Margin="10" BorderThickness="1" >
