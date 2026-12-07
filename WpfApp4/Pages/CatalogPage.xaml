@@ -6,7 +6,7 @@
       xmlns:local="clr-namespace:WpfApp4.Pages"
       mc:Ignorable="d" 
       d:DesignHeight="450" d:DesignWidth="800"
-      Title="CatalogPage">
+      Title="ВелосипедДрайв">
 
     <Grid>
         
@@ -68,7 +68,7 @@
 
                             <Border Grid.Column="1"  BorderBrush="Black" Margin="10" BorderThickness="1" >
                                 <StackPanel HorizontalAlignment="Left" Margin="5,5,0,0">
-                                    <TextBlock TextWrapping="Wrap">
+                                    <TextBlock TextWrapping="Wrap" FontWeight="Bold">
                                         <Run Text="{Binding CategoryName, Mode=OneWay}"></Run>
                                         <Run Text=" | "></Run>
                                         <Run Text="{Binding Name, Mode=OneWay}"></Run>
