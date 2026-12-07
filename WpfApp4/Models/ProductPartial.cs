@@ -13,7 +13,7 @@ namespace WpfApp4
         {
             get
             {
-                return Category.Name;
+                return Category?.Name;
             }
         }
         public string DiscountNum
@@ -27,21 +27,21 @@ namespace WpfApp4
         {
             get
             {
-                return Supplier.Name;
+                return Supplier?.Name;
             }
         }
         public string ProducerName
         {
             get
             {
-                return Producer.Name;
+                return Producer?.Name;
             }
         }
         public bool Discount15
         {
             get
             {
-                return Discount > 15;
+                return Discount > 17;
             }
         }
         public bool HasDiscount
