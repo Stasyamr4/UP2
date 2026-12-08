@@ -8,6 +8,6 @@ namespace WpfApp4
 {
     internal class Core
     {
-        public static Mura_BicycleEntities Context = new Mura_BicycleEntities();
+        public static BicycleEntities Context = new BicycleEntities();
     }
 }

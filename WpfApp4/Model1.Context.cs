@@ -13,10 +13,10 @@ namespace WpfApp4
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class Mura_BicycleEntities : DbContext
+    public partial class BicycleEntities : DbContext
     {
-        public Mura_BicycleEntities()
-            : base("name=Mura_BicycleEntities")
+        public BicycleEntities()
+            : base("name=BicycleEntities")
         {
         }
     
