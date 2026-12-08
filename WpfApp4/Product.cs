@@ -34,7 +34,7 @@ namespace WpfApp4
     
         public virtual Category Category { get; set; }
         public virtual Producer Producer { get; set; }
-        public virtual Supplier Supplier { get; set; }
         public virtual ICollection<ProductOrder> ProductOrder { get; set; }
+        public virtual Supplier Supplier { get; set; }
     }
 }

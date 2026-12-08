@@ -20,11 +20,11 @@ namespace WpfApp4
         }
     
         public int ID { get; set; }
-        public System.DateTime DateOrder { get; set; }
-        public System.DateTime DateDelivery { get; set; }
+        public System.DateTime OrderDate { get; set; }
+        public Nullable<System.DateTime> DeliveryDate { get; set; }
         public int AddressID { get; set; }
         public int UserID { get; set; }
-        public int Code { get; set; }
+        public string Code { get; set; }
         public int StatusID { get; set; }
     
         public virtual Address Address { get; set; }

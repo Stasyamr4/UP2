@@ -200,18 +200,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <Resource Include="Images\1.JPG" />
-    <Resource Include="Images\10.JPG" />
-    <Resource Include="Images\2.JPG" />
-    <Resource Include="Images\3.JPG" />
-    <Resource Include="Images\4.JPG" />
-    <Resource Include="Images\5.JPG" />
-    <Resource Include="Images\6.JPG" />
-    <Resource Include="Images\7.JPG" />
-    <Resource Include="Images\8.JPG" />
-    <Resource Include="Images\9.JPG" />
-    <Resource Include="Images\icon.ico" />
-    <Resource Include="Images\icon.jpg" />
     <Resource Include="Images\icon.png" />
     <Resource Include="Images\picture.png" />
   </ItemGroup>
@@ -219,6 +207,16 @@
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <ItemGroup>
+    <Resource Include="Images\2G3280.jpg" />
+    <Resource Include="Images\3L7RCZ.jpg" />
+    <Resource Include="Images\3XBOTN.jpeg" />
+    <Resource Include="Images\BPV4MM.jpg" />
+    <Resource Include="Images\F895RB.jpg" />
+    <Resource Include="Images\JVL42J.jpg" />
+    <Resource Include="Images\MIO8YV.jpg" />
+    <Resource Include="Images\PMEZMH.jpg" />
+    <Resource Include="Images\S72AM3.jpg" />
+    <Resource Include="Images\UER2QD.jpg" />
     <Content Include="Model1.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <DependentUpon>Model1.edmx</DependentUpon>

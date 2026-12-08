@@ -17,7 +17,7 @@ namespace WpfApp4
         public int ID { get; set; }
         public int OrderID { get; set; }
         public int ProductID { get; set; }
-        public int Count { get; set; }
+        public int CountProduct { get; set; }
     
         public virtual Order Order { get; set; }
         public virtual Product Product { get; set; }

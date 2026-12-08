@@ -18,7 +18,7 @@
         <Border Grid.Row="0" Background="{StaticResource Additationbrush}">
             <Grid>
                 <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
-                    <TextBlock Margin="10,0,0,0" Text="Игрушки" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
+                    <TextBlock Margin="10,0,0,0" Text="СтройМатериалы" Style="{StaticResource HeaderTextStyle}" VerticalAlignment="Center"/>
                     <Image Source="/Images/icon.png" HorizontalAlignment="Left" Margin="10"/>
                 </StackPanel>
 
@@ -54,7 +54,7 @@
                                     </TextBlock>
                                     <TextBlock Style="{StaticResource BasicTextStyle}">
                                         <Run Text="Дата заказа: "></Run>
-                                        <Run Text="{Binding DateOrder, Mode=OneWay, StringFormat='dd.MM.yyyy'}"></Run>
+                                        <Run Text="{Binding OrderDate, Mode=OneWay, StringFormat='dd.MM.yyyy'}"></Run>
                                     </TextBlock>
                                 </StackPanel>
                             </Border>
@@ -62,7 +62,7 @@
                             <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Margin="10,5,5,5">
                                 <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="5">
                                     <TextBlock Text="Дата доставки:" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
-                                    <TextBlock Text="{Binding DateDelivery, Mode=OneWay, StringFormat='dd.MM.yyyy'}" TextWrapping="Wrap" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
+                                    <TextBlock Text="{Binding DeliveryDate, Mode=OneWay, StringFormat='dd.MM.yyyy'}" TextWrapping="Wrap" HorizontalAlignment="Center" Style="{StaticResource BasicTextStyle}"/>
                                 </StackPanel>
                             </Border>
                         </Grid>

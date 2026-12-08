@@ -10,7 +10,7 @@
 
     <Grid>
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-            <TextBlock Text="Магазин игрушек" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
+            <TextBlock Text="Магазин Стройматериалов" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
             <TextBlock Text="АВТОРИЗАЦИЯ" Margin="0,0,0,20" HorizontalAlignment="Center"></TextBlock>
             <TextBlock Text="Введите логин" Margin="0,0,0,10" HorizontalAlignment="Center"></TextBlock>
             <TextBox x:Name="Login" ToolTip="Введите логин"></TextBox>

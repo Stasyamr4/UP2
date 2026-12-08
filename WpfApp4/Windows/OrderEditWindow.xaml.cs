@@ -93,10 +93,10 @@ namespace WpfApp4.Windows
             DeleteOrderButton.Visibility = Visibility.Visible;
 
             OrderArticleBox.Text = _order.OrderArticle;
-            OrderDateBox.Text = _order.DateOrder.ToShortDateString();
-            if (_order.DateDelivery != null)
+            OrderDateBox.Text = _order.OrderDate.ToShortDateString();
+            if (_order.DeliveryDate != null)
             {
-                OrderDeliveryDateBox.Text = _order.DateDelivery.ToShortDateString();
+                OrderDeliveryDateBox.Text = _order.DeliveryDate.Value.ToShortDateString();
             }
             OrderCodeBox.Text = _order.Code.ToString();
         }
@@ -176,25 +176,21 @@ namespace WpfApp4.Windows
                 {
                     ProductID = product.ID,
                     Product = product,
-                    Count = count
+                    CountProduct = count
                 });
             }
             if (orderDeliveryDate.HasValue)
             {
-                _order.DateDelivery = orderDeliveryDate.Value;
+                _order.DeliveryDate = orderDeliveryDate.Value;
             }
 
-            if (!int.TryParse(OrderCodeBox.Text.Trim(), out int code))
-            {
-                MessageBox.Show("Введите корректный числовой код получения заказа.", "Ошибка ввода", MessageBoxButton.OK, MessageBoxImage.Warning);
-                return false;
-            }
+           
 
-            _order.DateOrder = orderDate;
+            _order.OrderDate = orderDate;
             _order.StatusID = (int)OrderStatusCombo.SelectedValue;
             _order.AddressID = (int)OrderPUPCombo.SelectedValue;
             _parsedProducts = tempProducts;
-            _order.Code = code;
+            _order.Code = OrderCodeBox.Text;
             _order.UserID = (int)OrderUserCombo.SelectedValue;
             return true;
         }

@@ -30,7 +30,7 @@ namespace WpfApp4
                 {
                     return string.Empty;
                 }
-                return string.Join(", ", ProductOrder.Select(op => $"{op.Product?.Article}, {op.Count}"));
+                return string.Join(", ", ProductOrder.Select(op => $"{op.Product?.Article}, {op.CountProduct}"));
             }
         }
     }

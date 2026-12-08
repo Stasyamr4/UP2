@@ -37,11 +37,11 @@ namespace WpfApp4
                 return Producer?.Name;
             }
         }
-        public bool Discount17
+        public bool Discount12
         {
             get
             {
-                return Discount > 17;
+                return Discount > 12;
             }
         }
         public bool HasDiscount

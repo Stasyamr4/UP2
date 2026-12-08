@@ -13,10 +13,10 @@ namespace WpfApp4
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class Mura_ToysEntities : DbContext
+    public partial class Mura_StroyMaterialsEntities : DbContext
     {
-        public Mura_ToysEntities()
-            : base("name=Mura_ToysEntities")
+        public Mura_StroyMaterialsEntities()
+            : base("name=Mura_StroyMaterialsEntities")
         {
         }
     

@@ -20,10 +20,10 @@ namespace WpfApp4
         }
     
         public int ID { get; set; }
+        public int RoleID { get; set; }
         public string Name { get; set; }
         public string Login { get; set; }
         public string Password { get; set; }
-        public int RoleID { get; set; }
     
         public virtual ICollection<Order> Order { get; set; }
         public virtual Role Role { get; set; }
