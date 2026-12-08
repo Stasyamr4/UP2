@@ -47,5 +47,13 @@ namespace WpfApp4
                 Back.Visibility = Visibility.Visible;
             }
         }
+
+        private void MainFrame_ContentRendered(object sender, EventArgs e)
+        {
+            if(MainFrame.Content is Page page)
+            {
+                this.Title = page.Title;
+            }
+        }
     }
 }
