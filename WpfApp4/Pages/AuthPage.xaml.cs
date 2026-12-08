@@ -29,27 +29,31 @@ namespace WpfApp4.Pages
         {
             if (String.IsNullOrWhiteSpace(login) || String.IsNullOrWhiteSpace(password))
             {
+                MessageBox.Show("Пожалуйста, заполните все поля", "Ошибка входа с пустыми полями", MessageBoxButton.OK, MessageBoxImage.Warning);
                 return false;
             }
-            else
+            try
             {
-                var busy = Core.Context.User.FirstOrDefault(x => x.Login == login);
-                if (busy == null)
+                var busy = Core.Context.User.FirstOrDefault(u => u.Login == login);
+                if (busy == null || busy.Login != login)
                 {
+                    MessageBox.Show("Такого пользователя нет в системе", "Проверьте правильность логина", MessageBoxButton.OK, MessageBoxImage.Error);
                     return false;
                 }
-                else
+                if (busy.Password != password)
                 {
-                    if (busy.Password == password)
-                    {
-                        user = busy;
-                        return true;
-                    }
-                    else
-                    {
-                        return false;
-                    }
+                    MessageBox.Show("Пароли не совпадают", "Проверьте правильность данных", MessageBoxButton.OK, MessageBoxImage.Error);
+
                 }
+                user = busy;
+                return true;
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Ошибка обращения к базе данных {ex.Message}", "Ошибка", MessageBoxButton.OK, MessageBoxImage.Error);
+                return false;
+
             }
         }
 
@@ -58,7 +62,7 @@ namespace WpfApp4.Pages
          
             if (Auth(Login.Text, Password.Password))
             {
-                MessageBox.Show("Добро пожаловать!");
+                MessageBox.Show("Добро пожаловать", "Успешный вход", MessageBoxButton.OK, MessageBoxImage.Information);
                 NavigationService.Navigate(new CatalogPage(user));
             }
             else
