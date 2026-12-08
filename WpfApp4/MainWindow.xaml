@@ -5,9 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WpfApp4"
         mc:Ignorable="d"
-        Title="Игрушки" Height="450" Width="800" Icon="/Images/icon.png">
+        Title="Игрушки" Height="450" Width="800" Icon="/Images/icon.png" Closing="Window_Closing" MinHeight="400" MinWidth="700">
     <Grid>
-        <Frame x:Name="MainFrame" Source="Pages/AuthPage.xaml" NavigationUIVisibility="Hidden" Navigated="MainFrame_Navigated"></Frame>
+        <Frame x:Name="MainFrame" Source="Pages/AuthPage.xaml" NavigationUIVisibility="Hidden" Navigated="MainFrame_Navigated" ContentRendered="MainFrame_ContentRendered"></Frame>
         <Button x:Name="BackButton" Content="Назад" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="20" Padding="7" Click="BackButton_Click"></Button>
     </Grid>
 </Window>
