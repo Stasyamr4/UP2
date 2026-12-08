@@ -207,6 +207,7 @@
     <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="db\materials.sql" />
     <Resource Include="Images\2G3280.jpg" />
     <Resource Include="Images\3L7RCZ.jpg" />
     <Resource Include="Images\3XBOTN.jpeg" />
